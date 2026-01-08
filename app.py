@@ -10,7 +10,7 @@ PASSWORD = 'Friska@2025'
 DATABASE = "FriskaAiCCM_HFWL"
 
 conn_str = (
-    "DRIVER={ODBC Driver 18 for SQL Server};"
+    "DRIVER={ODBC Driver 17 for SQL Server};"
     f"SERVER={SERVER};"
     f"DATABASE={DATABASE};"
     f"UID={USERNAME};"
@@ -166,3 +166,4 @@ if st.button("📁 Submit Evaluation"):
 
         except Exception as e:
             st.error(f"Database error: {e}")
+
